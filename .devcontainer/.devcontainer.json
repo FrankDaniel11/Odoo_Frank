@@ -1,0 +1,15 @@
+{
+    "name": "Odoo Community",
+    "image": "mcr.microsoft.com/devcontainers/python:3.10",
+    "features": {
+        "ghcr.io/devcontainers/features/docker-in-docker:1": {}
+    },
+    "postCreateCommand": "pip install odoo==17.0", 
+    "forwardPorts": [8069],
+    "portsAttributes": {
+        "8069": {
+            "label": "Odoo Web",
+            "onAutoForward": "notify"
+        }
+    }
+}
